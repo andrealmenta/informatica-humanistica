@@ -1,0 +1,362 @@
+{
+  "record": [
+    {
+      "id": "OGG-0001",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Libro Corale B. 4",
+      "autore": "Maestro dei graduali (attribuito)",
+      "anno": 1390,
+      "datazione": "ultimo quarto del XIV secolo",
+      "luogo": "Pisa",
+      "tipologia": "Libro corale",
+      "materia": "pergamena/ miniatura",
+      "soggetti": [
+        "libri corali",
+        "miniatura"
+      ],
+      "descrizione": "Libro corale miniato su pergamena, attribuito al Maestro dei graduali; Pisa, ultimo quarto del XIV secolo.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0002",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Libro Corale C. 6",
+      "autore": "Maestro dei graduali (attribuito)",
+      "anno": 1390,
+      "datazione": "ultimo quarto del XIV secolo",
+      "luogo": "Pisa",
+      "tipologia": "Libro corale",
+      "materia": "pergamena/ miniatura",
+      "soggetti": [
+        "libri corali",
+        "miniatura"
+      ],
+      "descrizione": "Libro corale miniato su pergamena, attribuito al Maestro dei graduali; Pisa, ultimo quarto del XIV secolo.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0003",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Iniziali filigranate di un corale (inv. S. Marco e Cenacoli 550)",
+      "autore": "Ambito fiorentino",
+      "anno": 1325,
+      "datazione": "prima metà del XIV secolo",
+      "luogo": "Firenze",
+      "tipologia": "Miniatura",
+      "materia": "pergamena/ miniatura/ penna/ inchiostro",
+      "soggetti": [
+        "libri corali",
+        "iniziali"
+      ],
+      "descrizione": "Iniziali filigranate a penna e inchiostro in un libro corale fiorentino della prima metà del XIV secolo.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0004",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Libro Corale C. 5",
+      "autore": "Ambito pisano",
+      "anno": 1345,
+      "datazione": "prima metà del XIV secolo (1340-1349 circa)",
+      "luogo": "Pisa",
+      "tipologia": "Libro corale",
+      "materia": "pergamena/ miniatura",
+      "soggetti": [
+        "libri corali",
+        "miniatura"
+      ],
+      "descrizione": "Libro corale miniato su pergamena di ambito pisano, realizzato intorno al 1340-1349.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0005",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Madonna con Bambino e angeli (Graduale F 72, c. 230v)",
+      "autore": "Bartolomeo di Fruosino (attribuito)",
+      "anno": 1417,
+      "datazione": "primo quarto del XV secolo (1412-1422 circa)",
+      "luogo": "Firenze",
+      "tipologia": "Miniatura",
+      "materia": "pergamena/ miniatura; pergamena/ pittura a tempera; gesso/ doratura",
+      "soggetti": [
+        "libri corali",
+        "graduali",
+        "Maria, Vergine"
+      ],
+      "descrizione": "Iniziale K del Kyrie nella messa della Vergine, con la Madonna e il Bambino nell'occhiello inferiore e due angeli in quello superiore; dal Graduale F 72 della chiesa di Sant'Egidio.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0006",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Libro Corale D. 7",
+      "autore": "Ambito pisano",
+      "anno": 1355,
+      "datazione": "metà del XIV secolo (1349-1360 circa)",
+      "luogo": "Pisa",
+      "tipologia": "Libro corale",
+      "materia": "pergamena/ miniatura",
+      "soggetti": [
+        "libri corali",
+        "antifonari",
+        "miniatura"
+      ],
+      "descrizione": "Antifonario miniato su pergamena di ambito pisano, della metà del XIV secolo.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0007",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Antifonario di Santa Croce, primo volume",
+      "autore": "Simone Camaldolese; Paolo Soldini",
+      "anno": 1382,
+      "datazione": "fine del XIV secolo (1380-1385 circa)",
+      "luogo": "Firenze",
+      "tipologia": "Libro corale",
+      "materia": "pergamena/ inchiostro bruno/ inchiostro rosso/ pittura a tempera/ oro",
+      "soggetti": [
+        "libri corali",
+        "antifonari",
+        "miniatura"
+      ],
+      "descrizione": "Primo volume dell'antifonario di Santa Croce a Firenze, miniato a tempera e oro da Simone Camaldolese e Paolo Soldini verso il 1380-1385.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0008",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Graduale di Santa Croce",
+      "autore": "Giovanni Crisostomo della Nave",
+      "anno": 1734,
+      "datazione": "1734",
+      "luogo": "Assisi",
+      "tipologia": "Libro corale",
+      "materia": "pergamena/ inchiostro/ pittura a tempera; legno/ intaglio; cuoio/ impressione; metallo/ sbalzo/ incisione",
+      "soggetti": [
+        "libri corali",
+        "graduali"
+      ],
+      "descrizione": "Graduale su pergamena con legatura in legno intagliato, cuoio impresso e metallo sbalzato; Assisi, 1734.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0009",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Iniziali filigranate dell'Antifonario Comune (inv. S. Marco e Cenacoli 522)",
+      "autore": "Ambito fiorentino",
+      "anno": 1446,
+      "datazione": "1446",
+      "luogo": "Firenze",
+      "tipologia": "Miniatura",
+      "materia": "pergamena/ miniatura; pergamena/ inchiostro",
+      "soggetti": [
+        "libri corali",
+        "antifonari",
+        "iniziali"
+      ],
+      "descrizione": "Iniziali filigranate a penna e inchiostro dell'Antifonario Comune; Firenze, 1446.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0010",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "San Giovanni Battista (Antifonario dei santi, inv. S. Marco e Cenacoli 520, c. 1r)",
+      "autore": "Zanobi Strozzi; Filippo Torelli",
+      "anno": 1447,
+      "datazione": "1447",
+      "luogo": "Firenze",
+      "tipologia": "Miniatura",
+      "materia": "pergamena/ miniatura; gesso/ doratura",
+      "soggetti": [
+        "libri corali",
+        "antifonari",
+        "Giovanni Battista, santo"
+      ],
+      "descrizione": "Iniziale miniata con san Giovanni Battista a c. 1r dell'Antifonario dei santi, di Zanobi Strozzi e Filippo Torelli; Firenze, 1447.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0011",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "San Giovanni Evangelista (Graduale, inv. S. Marco e Cenacoli 515, c. 9r)",
+      "autore": "Zanobi Strozzi; Filippo Torelli",
+      "anno": 1450,
+      "datazione": "1448-1453",
+      "luogo": "Firenze",
+      "tipologia": "Miniatura",
+      "materia": "pergamena/ miniatura; gesso/ doratura",
+      "soggetti": [
+        "libri corali",
+        "graduali",
+        "Giovanni Evangelista, santo"
+      ],
+      "descrizione": "Iniziale miniata con san Giovanni Evangelista a c. 9r di un graduale, di Zanobi Strozzi e Filippo Torelli; Firenze, 1448-1453.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "OGG-0012",
+      "tipo": "oggetto",
+      "classe_rdf": "crm:E22_Human-Made_Object",
+      "titolo": "Missione di San Domenico (Graduale B, inv. S. Marco e Cenacoli 516, c. 48v)",
+      "autore": "Zanobi Strozzi; Filippo Torelli",
+      "anno": 1453,
+      "datazione": "1453-1454",
+      "luogo": "Firenze",
+      "tipologia": "Miniatura",
+      "materia": "pergamena/ miniatura; gesso/ doratura",
+      "soggetti": [
+        "libri corali",
+        "graduali",
+        "Domenico, santo"
+      ],
+      "descrizione": "Iniziale miniata con la missione di san Domenico a c. 48v del Graduale B, di Zanobi Strozzi e Filippo Torelli; Firenze, 1453-1454.",
+      "licenza": "CC BY 4.0",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "TXT-0001",
+      "tipo": "testo",
+      "classe_rdf": "lrmoo:F2_Expression",
+      "titolo": "Stabat Mater",
+      "autore": "Jacopone da Todi (attribuito)",
+      "anno": 1300,
+      "datazione": "fine del XIII secolo",
+      "luogo": "Todi",
+      "tipologia": "Sequenza",
+      "forma": "Strofe di tre versi (due ottonari e un settenario)",
+      "soggetti": [
+        "sequenze",
+        "Maria, Vergine",
+        "Passione di Gesù Cristo"
+      ],
+      "descrizione": "Sequenza latina sul dolore della Madre ai piedi della croce, con la preghiera di condividerne il pianto.",
+      "licenza": "Pubblico dominio",
+      "testo": "Stabat Mater dolorosa\niuxta crucem lacrimosa,\ndum pendebat Filius.\n\nCuius animam gementem,\ncontristatam et dolentem\npertransivit gladius.\n\nO quam tristis et afflicta\nfuit illa benedicta\nmater Unigeniti!\n\nQuae maerebat et dolebat,\npia Mater, dum videbat\nnati poenas incliti.\n\nQuis est homo qui non fleret,\nmatrem Christi si videret\nin tanto supplicio?\n\nQuis non posset contristari\nChristi Matrem contemplari\ndolentem cum Filio?\n\nPro peccatis suae gentis\nvidit Iesum in tormentis,\net flagellis subditum.\n\nVidit suum dulcem natum\nmoriendo desolatum,\ndum emisit spiritum.",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "TXT-0002",
+      "tipo": "testo",
+      "classe_rdf": "lrmoo:F2_Expression",
+      "titolo": "Donna de Paradiso",
+      "autore": "Jacopone da Todi",
+      "anno": 1290,
+      "datazione": "fine del XIII secolo",
+      "luogo": "Todi",
+      "tipologia": "Lauda",
+      "forma": "",
+      "soggetti": [
+        "laude",
+        "Maria, Vergine",
+        "Passione di Gesù Cristo"
+      ],
+      "descrizione": "Lauda drammatica sulla Passione vista attraverso il dolore di Maria.",
+      "licenza": "Pubblico dominio",
+      "testo": "",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    },
+    {
+      "id": "TXT-0003",
+      "tipo": "testo",
+      "classe_rdf": "lrmoo:F2_Expression",
+      "titolo": "Paradiso, canto XXXIII (vv. 1-63)",
+      "autore": "Dante Alighieri",
+      "anno": 1320,
+      "datazione": "1316-1321 circa",
+      "luogo": "Ravenna",
+      "tipologia": "Poesia",
+      "forma": "Terzine di endecasillabi",
+      "soggetti": [
+        "Dante Alighieri. Divina Commedia",
+        "Maria, Vergine",
+        "preghiera"
+      ],
+      "descrizione": "La preghiera di san Bernardo alla Vergine e l'inizio della visione di Dio.",
+      "licenza": "Pubblico dominio",
+      "testo": "Vergine Madre, figlia del tuo figlio,\numile e alta più che creatura,\ntermine fisso d'etterno consiglio,\n\ntu se' colei che l'umana natura\nnobilitasti sì, che 'l suo fattore\nnon disdegnò di farsi sua fattura.\n\nNel ventre tuo si raccese l'amore,\nper lo cui caldo ne l'etterna pace\ncosì è germinato questo fiore.\n\nQui se' a noi meridïana face\ndi caritate, e giuso, intra ' mortali,\nse' di speranza fontana vivace.\n\nDonna, se' tanto grande e tanto vali,\nche qual vuol grazia e a te non ricorre,\nsua disïanza vuol volar sanz' ali.\n\nLa tua benignità non pur soccorre\na chi domanda, ma molte fïate\nliberamente al dimandar precorre.\n\nIn te misericordia, in te pietate,\nin te magnificenza, in te s'aduna\nquantunque in creatura è di bontate.\n\nOr questi, che da l'infima lacuna\nde l'universo infin qui ha vedute\nle vite spiritali ad una ad una,\n\nsupplica a te, per grazia, di virtute\ntanto, che possa con li occhi levarsi\npiù alto verso l'ultima salute.\n\nE io, che mai per mio veder non arsi\npiù ch'i' fo per lo suo, tutti miei prieghi\nti porgo, e priego che non sieno scarsi,\n\nperché tu ogne nube li disleghi\ndi sua mortalità co' prieghi tuoi,\nsì che 'l sommo piacer li si dispieghi.\n\nAncor ti priego, regina, che puoi\nciò che tu vuoli, che conservi sani,\ndopo tanto veder, li affetti suoi.\n\nVinca tua guardia i movimenti umani:\nvedi Beatrice con quanti beati\nper li miei prieghi ti chiudon le mani!\n\nLi occhi da Dio diletti e venerati,\nfissi ne l'orator, ne dimostraro\nquanto i devoti prieghi le son grati;\n\nindi a l'etterno lume s'addrizzaro,\nnel qual non si dee creder che s'invii\nper creatura l'occhio tanto chiaro.\n\nE io ch'al fine di tutt' i disii\nappropinquava, sì com' io dovea,\nl'ardor del desiderio in me finii.\n\nBernardo m'accennava, e sorridea,\nperch' io guardassi suso; ma io era\ngià per me stesso tal qual ei volea:\n\nché la mia vista, venendo sincera,\ne più e più intrava per lo raggio\nde l'alta luce che da sé è vera.\n\nDa quinci innanzi il mio veder fu maggio\nche 'l parlar mostra, ch'a tal vista cede,\ne cede la memoria a tanto oltraggio.\n\nQual è colüi che sognando vede,\nche dopo 'l sogno la passione impressa\nrimane, e l'altro a la mente non riede,\n\ncotal son io, ché quasi tutta cessa\nmia visione, e ancor mi distilla\nnel core il dolce che nacque da essa.",
+      "immagine": "",
+      "alt": "",
+      "crediti": ""
+    }
+  ],
+  "collegamenti": [
+    {
+      "testo": "TXT-0003",
+      "oggetto": "OGG-0005",
+      "tipo": "illustra",
+      "passo": "Vergine Madre, figlia del tuo figlio",
+      "nota": "La miniatura apre la messa della Vergine con la Madonna e il Bambino: dà un'immagine alla Madre e al Figlio che Bernardo invoca nella preghiera."
+    },
+    {
+      "testo": "TXT-0003",
+      "oggetto": "OGG-0006",
+      "tipo": "contesto",
+      "passo": "Donna, se' tanto grande e tanto vali",
+      "nota": "La preghiera alla Vergine del Paradiso e l'antifonario pisano della metà del Trecento appartengono alla stessa devozione mariana della Toscana del XIV secolo."
+    },
+    {
+      "testo": "TXT-0001",
+      "oggetto": "OGG-0008",
+      "tipo": "contesto",
+      "passo": "Stabat Mater dolorosa",
+      "nota": "La sequenza attribuita al francescano Jacopone e il graduale di Assisi, la città di san Francesco, condividono l'ambiente francescano; dal 1727 lo Stabat Mater entra nel Messale romano come sequenza, e il graduale è del 1734."
+    },
+    {
+      "testo": "TXT-0002",
+      "oggetto": "OGG-0007",
+      "tipo": "contesto",
+      "passo": "",
+      "nota": "Jacopone da Todi era frate minore e Santa Croce è la chiesa francescana di Firenze: lauda e antifonario nascono nello stesso ambiente francescano."
+    }
+  ]
+}

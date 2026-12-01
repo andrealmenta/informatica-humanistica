@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paradiso, canto XXXIII: una scheda, tutti i formati</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Spectral:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<!-- =====================================================================
+     ESERCIZIO 2: tutto il modulo 2 in una sola scheda.
+     Collezione: libri corali miniati (dati dal Catalogo generale dei Beni
+     Culturali, ICCD) e testi di pubblico dominio collegati.
+     Solo HTML e CSS: niente JavaScript. Le parti che si aprono e si
+     chiudono usano l'elemento <details>; i file si scaricano con
+     l'attributo download dei link.
+     ===================================================================== -->
+
+<header>
+  <div class="contenitore">
+    <p class="occhiello">Esercizio 2 · Modulo 2: dati e modelli</p>
+    <h1>Paradiso, canto XXXIII</h1>
+    <p class="sottotitolo">Dante Alighieri, 1316–1321 circa. Una scheda della mia collezione di libri corali, tutti i formati visti a lezione.</p>
+    <nav aria-label="In questa pagina">
+      <a href="#scheda">Scheda</a>
+      <a href="#dublin-core">Dublin Core</a>
+      <a href="#tei">Edizione TEI</a>
+      <a href="#lessico">Profilo lessicale</a>
+      <a href="#rdf">Collegamenti in RDF</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenitore">
+
+  <!-- ===================== 1. LA SCHEDA (lezione 6) ===================== -->
+  <section id="scheda">
+    <p class="lezione">Lezione 6 · Modellare una collezione</p>
+    <h2>La scheda</h2>
+    <p class="descrizione">La preghiera di san Bernardo alla Vergine e l&#x27;inizio della visione di Dio.</p>
+
+    <div class="due-colonne">
+      <dl class="metadati">
+        <dt>Identificativo</dt><dd>TXT-0003</dd>
+        <dt>Tipo</dt><dd>testo</dd>
+        <dt>Classe RDF</dt><dd><code>lrmoo:F2_Expression</code></dd>
+        <dt>Titolo</dt><dd>Paradiso, canto XXXIII (vv. 1-63)</dd>
+        <dt>Autore</dt><dd>Dante Alighieri</dd>
+        <dt>Anno</dt><dd>1320</dd>
+        <dt>Datazione</dt><dd>1316-1321 circa</dd>
+        <dt>Luogo</dt><dd>Ravenna</dd>
+        <dt>Tipologia</dt><dd>Poesia <span class="vocabolario">vocabolario controllato</span></dd>
+        <dt>Forma</dt><dd>Terzine di endecasillabi</dd>
+        <dt>Soggetti</dt><dd><span class="etichetta">Dante Alighieri. Divina Commedia</span> <span class="etichetta">Maria, Vergine</span> <span class="etichetta">preghiera</span></dd>
+        <dt>Licenza</dt><dd>Pubblico dominio <span class="vocabolario">vocabolario controllato</span></dd>
+        <dt>Fonte</dt><dd><cite>La Commedia secondo l'antica vulgata</cite>, a cura di G. Petrocchi (Biblioteca italiana)</dd>
+      </dl>
+
+      <!-- Il testo: i numeri dei versi li scrive il CSS, con un contatore -->
+      <div class="poesia">
+        <p class="strofa">
+          <span class="verso"><a class="passo" href="#rdf" title="Collegato alla Madonna con Bambino del Graduale F 72">Vergine Madre, figlia del tuo figlio,</a></span>
+          <span class="verso">umile e alta più che creatura,</span>
+          <span class="verso">termine fisso d&#x27;etterno consiglio,</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">tu se&#x27; colei che l&#x27;umana natura</span>
+          <span class="verso">nobilitasti sì, che &#x27;l suo fattore</span>
+          <span class="verso">non disdegnò di farsi sua fattura.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Nel ventre tuo si raccese l&#x27;amore,</span>
+          <span class="verso">per lo cui caldo ne l&#x27;etterna pace</span>
+          <span class="verso">così è germinato questo fiore.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Qui se&#x27; a noi meridïana face</span>
+          <span class="verso">di caritate, e giuso, intra &#x27; mortali,</span>
+          <span class="verso">se&#x27; di speranza fontana vivace.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Donna, se&#x27; tanto grande e tanto vali,</span>
+          <span class="verso">che qual vuol grazia e a te non ricorre,</span>
+          <span class="verso">sua disïanza vuol volar sanz&#x27; ali.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">La tua benignità non pur soccorre</span>
+          <span class="verso">a chi domanda, ma molte fïate</span>
+          <span class="verso">liberamente al dimandar precorre.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">In te misericordia, in te pietate,</span>
+          <span class="verso">in te magnificenza, in te s&#x27;aduna</span>
+          <span class="verso">quantunque in creatura è di bontate.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Or questi, che da l&#x27;infima lacuna</span>
+          <span class="verso">de l&#x27;universo infin qui ha vedute</span>
+          <span class="verso">le vite spiritali ad una ad una,</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">supplica a te, per grazia, di virtute</span>
+          <span class="verso">tanto, che possa con li occhi levarsi</span>
+          <span class="verso">più alto verso l&#x27;ultima salute.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">E io, che mai per mio veder non arsi</span>
+          <span class="verso">più ch&#x27;i&#x27; fo per lo suo, tutti miei prieghi</span>
+          <span class="verso">ti porgo, e priego che non sieno scarsi,</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">perché tu ogne nube li disleghi</span>
+          <span class="verso">di sua mortalità co&#x27; prieghi tuoi,</span>
+          <span class="verso">sì che &#x27;l sommo piacer li si dispieghi.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Ancor ti priego, regina, che puoi</span>
+          <span class="verso">ciò che tu vuoli, che conservi sani,</span>
+          <span class="verso">dopo tanto veder, li affetti suoi.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Vinca tua guardia i movimenti umani:</span>
+          <span class="verso">vedi Beatrice con quanti beati</span>
+          <span class="verso">per li miei prieghi ti chiudon le mani!</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Li occhi da Dio diletti e venerati,</span>
+          <span class="verso">fissi ne l&#x27;orator, ne dimostraro</span>
+          <span class="verso">quanto i devoti prieghi le son grati;</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">indi a l&#x27;etterno lume s&#x27;addrizzaro,</span>
+          <span class="verso">nel qual non si dee creder che s&#x27;invii</span>
+          <span class="verso">per creatura l&#x27;occhio tanto chiaro.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">E io ch&#x27;al fine di tutt&#x27; i disii</span>
+          <span class="verso">appropinquava, sì com&#x27; io dovea,</span>
+          <span class="verso">l&#x27;ardor del desiderio in me finii.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Bernardo m&#x27;accennava, e sorridea,</span>
+          <span class="verso">perch&#x27; io guardassi suso; ma io era</span>
+          <span class="verso">già per me stesso tal qual ei volea:</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">ché la mia vista, venendo sincera,</span>
+          <span class="verso">e più e più intrava per lo raggio</span>
+          <span class="verso">de l&#x27;alta luce che da sé è vera.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Da quinci innanzi il mio veder fu maggio</span>
+          <span class="verso">che &#x27;l parlar mostra, ch&#x27;a tal vista cede,</span>
+          <span class="verso">e cede la memoria a tanto oltraggio.</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">Qual è colüi che sognando vede,</span>
+          <span class="verso">che dopo &#x27;l sogno la passione impressa</span>
+          <span class="verso">rimane, e l&#x27;altro a la mente non riede,</span>
+        </p>
+        <p class="strofa">
+          <span class="verso">cotal son io, ché quasi tutta cessa</span>
+          <span class="verso">mia visione, e ancor mi distilla</span>
+          <span class="verso">nel core il dolce che nacque da essa.</span>
+        </p>
+      </div>
+    </div>
+
+    <h3>Lo schema e i dati della collezione</h3>
+    <p>La scheda segue uno schema di 18 campi; per ogni campo lo schema indica tipo, obbligo, vocabolario e la corrispondenza in Dublin Core e in CIDOC-CRM e LRMoo. I dati completi sono in due formati: una tabella e una struttura.</p>
+    <div class="tre-file">
+      <a href="dati/schema.csv" download>
+        <strong>Scarica lo schema</strong>
+        <span>schema.csv: la scheda del dataset, un campo per riga</span>
+      </a>
+      <a href="dati/collezione.csv" download>
+        <strong>Scarica i dati in CSV</strong>
+        <span>collezione.csv: 15 record, una riga per record</span>
+      </a>
+      <a href="dati/collezione.json" download>
+        <strong>Scarica i dati in JSON</strong>
+        <span>collezione.json: 15 record e 4 collegamenti</span>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ===================== 2. DUBLIN CORE (lezione 7) ===================== -->
+  <section id="dublin-core">
+    <p class="lezione">Lezione 7 · Formati, standard, licenze e diritti</p>
+    <h2>La stessa scheda in Dublin Core</h2>
+    <p>Ogni campo della scheda corrisponde a uno dei 15 elementi del Dublin Core. Uno non ha corrispondenza: la forma metrica.</p>
+
+    <details>
+      <summary>Vedi la corrispondenza campo per campo</summary>
+      <div class="tabella">
+        <table>
+          <tr><th>Campo della scheda</th><th>Elemento Dublin Core</th><th>Valore</th></tr>
+          <tr><td>id</td><td><code>dc:identifier</code></td><td>TXT-0003</td></tr>
+          <tr><td>titolo</td><td><code>dc:title</code></td><td>Paradiso, canto XXXIII (vv. 1-63)</td></tr>
+          <tr><td>autore</td><td><code>dc:creator</code></td><td>Alighieri, Dante</td></tr>
+          <tr><td>anno, datazione</td><td><code>dc:date</code></td><td>1320</td></tr>
+          <tr><td>luogo</td><td><code>dc:coverage</code></td><td>Ravenna</td></tr>
+          <tr><td>tipo, tipologia</td><td><code>dc:type</code></td><td>Text; Poesia</td></tr>
+          <tr><td>soggetti</td><td><code>dc:subject</code></td><td>Dante Alighieri. Divina Commedia; Maria, Vergine; preghiera</td></tr>
+          <tr><td>descrizione</td><td><code>dc:description</code></td><td>La preghiera di san Bernardo alla Vergine…</td></tr>
+          <tr><td>(lingua)</td><td><code>dc:language</code></td><td>it</td></tr>
+          <tr><td>fonte</td><td><code>dc:source</code></td><td>ed. Petrocchi, Biblioteca italiana</td></tr>
+          <tr><td>collegamento</td><td><code>dc:relation</code></td><td>OGG-0005</td></tr>
+          <tr><td>licenza</td><td><code>dc:rights</code></td><td>Pubblico dominio</td></tr>
+          <tr class="senza"><td>forma</td><td>nessun elemento adatto</td><td>Terzine di endecasillabi</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details>
+      <summary>Vedi il file Dublin Core in XML</summary>
+<pre><code>&lt;oai_dc:dc xmlns:oai_dc=&quot;http://www.openarchives.org/OAI/2.0/oai_dc/&quot;
+           xmlns:dc=&quot;http://purl.org/dc/elements/1.1/&quot;&gt;
+  &lt;dc:identifier&gt;TXT-0003&lt;/dc:identifier&gt;
+  &lt;dc:identifier&gt;https://andrealmenta.github.io/informatica-humanistica/id/TXT-0003&lt;/dc:identifier&gt;
+  &lt;dc:title xml:lang=&quot;it&quot;&gt;Paradiso, canto XXXIII (vv. 1-63)&lt;/dc:title&gt;
+  &lt;dc:creator&gt;Alighieri, Dante&lt;/dc:creator&gt;
+  &lt;dc:date&gt;1320&lt;/dc:date&gt;
+  &lt;dc:coverage&gt;Ravenna&lt;/dc:coverage&gt;
+  &lt;dc:type&gt;Text&lt;/dc:type&gt;
+  &lt;dc:type xml:lang=&quot;it&quot;&gt;Poesia&lt;/dc:type&gt;
+  &lt;dc:subject xml:lang=&quot;it&quot;&gt;Dante Alighieri. Divina Commedia&lt;/dc:subject&gt;
+  &lt;dc:subject xml:lang=&quot;it&quot;&gt;Maria, Vergine&lt;/dc:subject&gt;
+  &lt;dc:subject xml:lang=&quot;it&quot;&gt;preghiera&lt;/dc:subject&gt;
+  &lt;dc:description xml:lang=&quot;it&quot;&gt;La preghiera di san Bernardo alla Vergine e l&amp;#x27;inizio della visione di Dio.&lt;/dc:description&gt;
+  &lt;dc:language&gt;it&lt;/dc:language&gt;
+  &lt;dc:source&gt;Dante Alighieri, La Commedia secondo l&#x27;antica vulgata, a cura di Giorgio Petrocchi; testo da Biblioteca italiana&lt;/dc:source&gt;
+  &lt;dc:relation&gt;https://andrealmenta.github.io/informatica-humanistica/id/OGG-0005&lt;/dc:relation&gt;
+  &lt;dc:rights&gt;Pubblico dominio&lt;/dc:rights&gt;
+&lt;/oai_dc:dc&gt;</code></pre>
+    </details>
+
+    <p class="azioni"><a class="pulsante" href="dati/paradiso-33-dc.xml" download>Scarica il Dublin Core (XML)</a></p>
+  </section>
+
+
+  <!-- ===================== 3. EDIZIONE TEI (lezione 8) ===================== -->
+  <section id="tei">
+    <p class="lezione">Lezione 8 · Il testo digitale</p>
+    <h2>L'edizione XML/TEI</h2>
+    <p>Il testo codificato secondo le linee guida TEI: terzine, versi numerati, il primo verso collegato alla miniatura della Madonna con Bambino. Un foglio di stile CSS dice al browser come mostrare i tag <code>&lt;lg&gt;</code> e <code>&lt;l&gt;</code>.</p>
+    <div class="tre-file">
+      <a href="tei/paradiso-33.xml" target="_blank" rel="noopener">
+        <strong>Leggi l'edizione</strong>
+        <span>Il file XML con il suo foglio di stile, nel browser</span>
+      </a>
+      <a href="tei/paradiso-33.xml" download>
+        <strong>Scarica l'XML sorgente</strong>
+        <span>paradiso-33.xml: da aprire in VS Code</span>
+      </a>
+      <a href="tei/paradiso-33.css" download>
+        <strong>Scarica il CSS</strong>
+        <span>paradiso-33.css: il foglio di stile dell'edizione</span>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ===================== 4. PROFILO LESSICALE (lezione 8) ===================== -->
+  <!-- Numeri di Voyant Tools (voyant-tools.org), corpus creato il 30/11/2026 con i vv. 1-63. -->
+  <section id="lessico">
+    <p class="lezione">Lezione 8 · Il testo digitale</p>
+    <h2>Il profilo lessicale</h2>
+
+    <div class="numeri">
+      <p><b>409</b> parole</p>
+      <p><b>252</b> forme distinte</p>
+      <p><b>0,62</b> varietà lessicale</p>
+    </div>
+    <p class="tenue">La varietà lessicale è il rapporto tra forme distinte e parole: 252 diviso 409 (in Voyant «densità del vocabolario», 0,616).</p>
+
+    <h3>Le parole piene più frequenti</h3>
+    <ul class="barre">
+      <li style="--valore: 100%"><span>prieghi</span><b>4</b></li>
+      <li style="--valore: 75%"><span>veder</span><b>3</b></li>
+      <li style="--valore: 75%"><span>creatura</span><b>3</b></li>
+      <li style="--valore: 50%"><span>occhi</span><b>2</b></li>
+      <li style="--valore: 50%"><span>vista</span><b>2</b></li>
+      <li style="--valore: 50%"><span>priego</span><b>2</b></li>
+      <li style="--valore: 50%"><span>grazia</span><b>2</b></li>
+      <li style="--valore: 50%"><span>vuol</span><b>2</b></li>
+      <li style="--valore: 50%"><span>alta</span><b>2</b></li>
+      <li style="--valore: 50%"><span>cede</span><b>2</b></li>
+    </ul>
+    <p class="tenue">Escluse le parole funzionali. Senza la lista di parole vuote, Voyant mette al primo posto «te» e «tanto» (6 volte), poi «qual» (4).</p>
+
+    <h3>Concordanze: «prieghi»</h3>
+    <div class="tabella">
+      <table class="kwic">
+        <tr><th>Verso</th><th class="sinistra">Contesto</th><th>Parola</th><th>Contesto</th></tr>
+        <tr><td>29</td><td class="sinistra">più ch'i' fo per lo suo, tutti miei</td><td class="chiave">prieghi</td><td></td></tr>
+        <tr><td>32</td><td class="sinistra">di sua mortalità co'</td><td class="chiave">prieghi</td><td>tuoi,</td></tr>
+        <tr><td>39</td><td class="sinistra">per li miei</td><td class="chiave">prieghi</td><td>ti chiudon le mani!</td></tr>
+        <tr><td>42</td><td class="sinistra">quanto i devoti</td><td class="chiave">prieghi</td><td>le son grati;</td></tr>
+      </table>
+    </div>
+
+    <h3>Confronto con un testo di Scrinium</h3>
+    <div class="tabella">
+      <table>
+        <tr><th>Testo</th><th>Parole</th><th>Forme</th><th>Varietà</th></tr>
+        <tr><td>Paradiso, canto XXXIII (vv. 1-63)</td><td>409</td><td>252</td><td>0,62</td></tr>
+        <tr><td>Pianto antico (Scrinium)</td><td>69</td><td>52</td><td>0,75</td></tr>
+      </table>
+    </div>
+
+    <h3>Commento</h3>
+    <p>Il profilo lessicale conferma che il passo è prima di tutto una preghiera. La parola piena più frequente è «prieghi» (4 volte) e, con «priego» (2), le forme del pregare sono 6. La concordanza mostra che la preghiera passa da una persona all'altra: Bernardo offre a Maria i suoi prieghi (v. 29), le chiede di pregare Dio con i suoi (v. 32), Beatrice e i beati si uniscono a lui (v. 39) e Maria mostra che la preghiera le è gradita (v. 42). Il secondo gruppo di parole riguarda il vedere: «veder», «vista» e «occhi» compaiono 7 volte e sono più fitte nella seconda parte (vv. 40-63), quando la preghiera finisce e comincia la visione. I numeri mostrano quindi la struttura del passo: prima la preghiera, poi lo sguardo. Senza la lista di parole vuote, Voyant mette al primo posto «te» (6 volte): la concordanza mostra che quattro occorrenze sono nell'anafora «in te» dei vv. 19-20, dove Bernardo elenca le virtù di Maria. Qui una parola «vuota» diventa importante per capire il testo. La varietà lessicale (0,62) è più bassa di quella di Pianto antico (0,75), ma il confronto va letto con cautela: il mio testo è circa sei volte più lungo, e nei testi lunghi le parole si ripetono di più.</p>
+  </section>
+
+
+  <!-- ===================== 5. COLLEGAMENTI IN RDF (lezione 9) ===================== -->
+  <section id="rdf">
+    <p class="lezione">Lezione 9 · Linked Open Data</p>
+    <h2>I collegamenti in RDF</h2>
+    <p>Ogni collegamento tra un testo e un oggetto è una tripla: soggetto, predicato, oggetto. Qui le quattro triple della collezione; in evidenza quella di Paradiso XXXIII.</p>
+
+    <figure class="grafo">
+      <svg viewBox="0 0 760 420" role="img" aria-labelledby="grafo-titolo">
+        <title id="grafo-titolo">Quattro collegamenti, uno per riga: a sinistra i testi, a destra i libri corali, uniti da dcterms:relation. In evidenza Paradiso XXXIII collegato alla Madonna con Bambino del Graduale F 72.</title>
+        <defs>
+          <marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="punta"/></marker>
+          <marker id="punta-ev" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="punta-ev"/></marker>
+        </defs>
+        <text x="110" y="18" class="intestazione">Testi (lrmoo:F2_Expression)</text>
+        <text x="650" y="18" class="intestazione">Oggetti (crm:E22)</text>
+
+        <g class="arco evidenza"><line x1="222" y1="62" x2="536" y2="62" marker-end="url(#punta-ev)"/><text x="379" y="52">dcterms:relation · illustra</text></g>
+        <g class="arco"><line x1="222" y1="167" x2="536" y2="167" marker-end="url(#punta)"/><text x="379" y="157">dcterms:relation · contesto</text></g>
+        <g class="arco"><line x1="222" y1="272" x2="536" y2="272" marker-end="url(#punta)"/><text x="379" y="262">dcterms:relation · contesto</text></g>
+        <g class="arco"><line x1="222" y1="377" x2="536" y2="377" marker-end="url(#punta)"/><text x="379" y="367">dcterms:relation · contesto</text></g>
+
+        <g class="nodo testo evidenza"><rect x="0" y="37" width="220" height="50" rx="8"/><text x="110" y="59">res:TXT-0003</text><text x="110" y="77" class="nome">Paradiso, XXXIII</text></g>
+        <g class="nodo oggetto evidenza"><rect x="540" y="37" width="220" height="50" rx="8"/><text x="650" y="59">res:OGG-0005</text><text x="650" y="77" class="nome">Madonna con Bambino</text></g>
+        <g class="nodo testo"><rect x="0" y="142" width="220" height="50" rx="8"/><text x="110" y="164">res:TXT-0003</text><text x="110" y="182" class="nome">Paradiso, XXXIII</text></g>
+        <g class="nodo oggetto"><rect x="540" y="142" width="220" height="50" rx="8"/><text x="650" y="164">res:OGG-0006</text><text x="650" y="182" class="nome">Libro Corale D. 7</text></g>
+        <g class="nodo testo"><rect x="0" y="247" width="220" height="50" rx="8"/><text x="110" y="269">res:TXT-0001</text><text x="110" y="287" class="nome">Stabat Mater</text></g>
+        <g class="nodo oggetto"><rect x="540" y="247" width="220" height="50" rx="8"/><text x="650" y="269">res:OGG-0008</text><text x="650" y="287" class="nome">Graduale di Santa Croce</text></g>
+        <g class="nodo testo"><rect x="0" y="352" width="220" height="50" rx="8"/><text x="110" y="374">res:TXT-0002</text><text x="110" y="392" class="nome">Donna de Paradiso</text></g>
+        <g class="nodo oggetto"><rect x="540" y="352" width="220" height="50" rx="8"/><text x="650" y="374">res:OGG-0007</text><text x="650" y="392" class="nome">Antifonario di Santa Croce</text></g>
+      </svg>
+      <figcaption>La tripla in evidenza si legge: «Paradiso, canto XXXIII è in relazione con la Madonna con Bambino del Graduale F 72». La miniatura illustra la Madre e il Figlio invocati nella preghiera.</figcaption>
+    </figure>
+
+    <details>
+      <summary>Vedi le triple in Turtle</summary>
+<pre><code><span class="c"># I prefissi (res:, dc:, dcterms:, crm:, lrmoo:) sono dichiarati nel file da scaricare</span>
+
+<span class="c"># La scheda, descritta con Dublin Core</span>
+res:TXT-0003 a lrmoo:F2_Expression ;
+    dc:title "Paradiso, canto XXXIII (vv. 1-63)"@it ;
+    dc:creator "Dante Alighieri" ;
+    dc:date "1320" ;
+    dc:subject "Dante Alighieri. Divina Commedia"@it , "Maria, Vergine"@it , "preghiera"@it ;
+    dc:rights "Pubblico dominio" ;
+    dcterms:relation res:OGG-0005 .
+
+<span class="c"># L'oggetto collegato, descritto con CIDOC-CRM</span>
+res:OGG-0005 a crm:E22_Human-Made_Object ;
+    dc:title "Madonna con Bambino e angeli (Graduale F 72, c. 230v)"@it ;
+    crm:P108i_was_produced_by res:OGG-0005-produzione .
+
+<span class="c"># Tutti i collegamenti della collezione</span>
+res:TXT-0003 dcterms:relation res:OGG-0005 .
+res:TXT-0003 dcterms:relation res:OGG-0006 .
+res:TXT-0001 dcterms:relation res:OGG-0008 .
+res:TXT-0002 dcterms:relation res:OGG-0007 .</code></pre>
+    </details>
+    <p class="azioni"><a class="pulsante" href="dati/collegamenti.ttl" download>Scarica le triple (Turtle)</a> <a class="pulsante" href="dati/oggetto.ttl" download>Scarica oggetto.ttl</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="contenitore">
+    <p>Esercizio di Andrea Almenta Granados, corso di Informatica umanistica, 2026/2027. I testi sono di pubblico dominio; i dati sui libri corali vengono dal Catalogo generale dei Beni Culturali (ICCD). Pagina scritta solo in HTML e CSS.</p>
+  </div>
+</footer>
+
+</body>
+</html>
